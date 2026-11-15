@@ -1,0 +1,37 @@
+{
+  "width": 400,
+  "height": 400,
+  "count": 3,
+  "detections": [
+    {
+      "class": "pothole",
+      "confidence": 0.918,
+      "box": [
+        0.0,
+        79.4,
+        76.3,
+        145.7
+      ]
+    },
+    {
+      "class": "pothole",
+      "confidence": 0.855,
+      "box": [
+        2.1,
+        19.2,
+        76.9,
+        62.4
+      ]
+    },
+    {
+      "class": "pothole",
+      "confidence": 0.692,
+      "box": [
+        79.5,
+        155.4,
+        275.9,
+        259.5
+      ]
+    }
+  ]
+}
