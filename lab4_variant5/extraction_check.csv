@@ -1,0 +1,51 @@
+﻿text,label_true,label_pred,question_type,tool,has_error_message,tool_not_in_text,ok_question_type,ok_tool,ok_has_error_message
+Как использовать предобученные веса COCO?,detection,llm,howto,,False,False,1,1,1
+"shap показывает что самый важный признак — идентификатор, это баг?",explain,explain,error,ShapleyValues,True,True,1,0,0
+Как использовать секреты Colab?,llm,,,,,False,0,0,0
+Почему один признак получил огромный вклад в SHAP?,explain,explain,definition,,False,False,0,0,1
+Как оформить README к сервису?,deploy,,,,,False,0,0,0
+Как посчитать частоту слов в корпусе?,nlp,nlp,definition,,False,False,0,1,1
+Как посчитать число токенов в промпте?,llm,llm,howto,,False,False,1,1,1
+Что такое значения Шепли?,explain,metrics,definition,,False,False,1,0,1
+"Как в отчёте написать вывод по SHAP, чтобы он был понятен заказчику?",explain,explain,definition,,False,False,0,0,1
+Как извлечь поля из текста с помощью языковой модели?,llm,llm,howto,,False,False,1,1,1
+Как оформить input_schema.json автоматически?,deploy,,,,,False,0,0,0
+Как объяснить решение модели регулятору?,explain,explain,howto,,False,False,1,1,1
+Как написать роль и инструкцию в промпте?,llm,llm,howto,,False,False,1,1,1
+как сравнить gain и shap и что писать если рейтинг не совпал,explain,explain,comparison,,False,False,1,0,1
+Как скорректировать порог отдельно для групп?,explain,llm,error,,False,False,0,1,1
+Как выбрать лучшую эпоху без утечки из теста?,nlp,metrics,definition,,False,False,0,1,1
+Как нормализовать эмбеддинги и зачем?,nlp,metrics,definition,,False,False,1,1,1
+Как закодировать признак с сотнями категорий для бустинга?,tabular,llm,howto,,False,False,1,1,1
+Что такое батчинг запросов к модели?,llm,nlp,definition,,False,False,1,1,1
+Как развернуть модель на сервере без Docker?,deploy,,,,,False,0,0,0
+Как собрать единый sklearn Pipeline из признаков и модели?,tabular,tabular,howto,,False,False,1,0,1
+"сколько будет стоить прогон 300 текстов через api, если промпт 800 токенов",llm,llm,error,,True,False,0,1,0
+Как LoRA уменьшает число обучаемых параметров?,llm,llm,definition,,False,False,1,0,1
+Стоит ли обучать отдельные модели для разных групп?,explain,llm,definition,,False,False,0,1,1
+Как обучить логистическую регрессию на эмбеддингах предложений?,nlp,llm,howto,,False,False,1,0,1
+Как удалить стоп-слова из русского текста?,nlp,nlp,definition,,False,False,0,1,1
+Как считать AP по 101 точке?,detection,metrics,definition,,False,False,0,1,1
+Как заставить модель отвечать «не знаю»?,llm,explain,howto,,False,False,1,1,1
+Как создать новые признаки и проверить их вклад абляцией?,tabular,metrics,howto,,False,False,1,1,1
+Нужно ли нормализовать целевую переменную в регрессии?,tabular,metrics,definition,,False,False,0,1,1
+Чем отличается онлайн-сервис от пакетной обработки по времени ответа?,deploy,llm,definition,,False,False,0,1,1
+Что такое воспроизводимость обучения и как её обеспечить?,deploy,metrics,definition,,False,False,1,1,1
+Как повторно запросить модель при ошибке формата?,llm,llm,howto,,False,False,1,1,1
+что такое стратифицированная кросс валидация,metrics,metrics,definition,,False,False,1,0,1
+"у меня в лабе 1 TotalCharges не переводится в число, пишет could not convert string to float, что делать",tabular,metrics,error,,True,False,1,1,1
+Что такое Mosaic аугментация?,detection,llm,definition,,False,False,1,0,1
+как проверить 50 текстов на галлюцинации в извлечённых полях,llm,llm,error,,False,False,0,1,1
+"Как показать, что модель воспроизводит политику отеля, а не причину отмены?",explain,explain,howto,,False,False,1,1,1
+Что такое chat template?,llm,llm,definition,,False,False,1,1,1
+Что такое GroupKFold и когда он нужен?,metrics,metrics,definition,,False,False,1,0,1
+Как посчитать recall при заданном ограничении на долю отобранных?,metrics,metrics,definition,,False,False,0,1,1
+Что такое positional encoding?,nlp,metrics,definition,,False,False,1,1,1
+Что такое grounding?,llm,nlp,definition,,False,False,1,1,1
+Как выбрать C в логистической регрессии для текстов?,nlp,llm,howto,,False,False,1,0,1
+Зачем префикс query: у моделей E5?,nlp,llm,definition,,False,False,1,0,1
+Что такое chain-of-thought?,llm,metrics,definition,,False,False,1,0,1
+Какие признаки лучше удалить как идентификаторы?,tabular,nlp,definition,,False,False,0,1,1
+Как вычислить precision и recall по матрице ошибок?,metrics,metrics,definition,,False,False,0,1,1
+Как записать лучшие гиперпараметры после подбора?,tabular,llm,definition,,False,False,0,1,1
+Как считать метрики по классам в sklearn через classification_report?,metrics,metrics,howto,,False,False,1,0,1
