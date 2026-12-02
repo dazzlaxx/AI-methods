@@ -1,0 +1,4 @@
+﻿model,dim,index_seconds,recall_at_5,mrr
+intfloat/multilingual-e5-small,384,4.2,0.878,0.7427
+intfloat/multilingual-e5-base,768,8.1,0.9024,0.7732
+BAAI/bge-m3,1024,27.4,0.9756,0.8606
